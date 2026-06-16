@@ -40,7 +40,7 @@ The mapper automatically extracts the code portion for lookup, and the registry 
 ### Installation
 
 ```bash
-pip install canada-code-mapper
+pip install git+https://github.com/jeremykid/canada-code-mapper.git
 ```
 
 For local development from this repository:
@@ -49,6 +49,9 @@ For local development from this repository:
 pip install -e ".[dev]"
 python -m pytest
 ```
+
+After the package is published to PyPI, it can be installed with
+`pip install canada-code-mapper`.
 
 ### Basic Usage
 
